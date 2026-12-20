@@ -7,6 +7,7 @@
 <p align="left">
   <a href="https://github.com/AuroraEvelynAria"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
   <a href="https://www.pixiv.net/users/71934453"><img src="https://img.shields.io/badge/Pixiv-0096FA?style=for-the-badge&logo=pixiv&logoColor=white" alt="Pixiv"></a>
+  <a href="https://github.com/delip/declauded"><img src="https://raw.githubusercontent.com/delip/declauded/main/svg/declauded-flat-square.svg" alt="declauded" height="20"/></a>
 </p>
 
 ---
@@ -75,3 +76,11 @@ Indexes your pixez downloads, groups multi-page works into one card, supports of
 <p align="center">
   <img src="https://github-stats-extended.vercel.app/api?username=AuroraEvelynAria&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
 </p>
+
+---
+
+## 📄 许可 / License
+
+本仓库内容采用 [MITNC-1.0](LICENSE)（MIT + NO CLAUDE License）。详见 [LICENSE](LICENSE) 与 [NO-CLAUDE.md](NO-CLAUDE.md)。
+
+This repository is licensed under [MITNC-1.0](LICENSE) (MIT + NO CLAUDE License). See [LICENSE](LICENSE) and [NO-CLAUDE.md](NO-CLAUDE.md).
